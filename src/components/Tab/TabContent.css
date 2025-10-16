@@ -1,0 +1,93 @@
+#tab-content {
+  padding: 2.5rem;
+  border-radius: 16px;
+  background: rgba(30, 41, 59, 0.8);
+  border: 1px solid rgba(59, 130, 246, 0.2);
+  box-shadow: 0 20px 40px -12px rgba(0, 0, 0, 0.4);
+  margin-top: 1.5rem;
+  position: relative;
+  overflow: hidden;
+}
+
+#tab-content::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 3px;
+  background: linear-gradient(90deg, #3b82f6, #8b5cf6, #06b6d4);
+  border-radius: 16px 16px 0 0;
+}
+
+#tab-content h3 {
+  margin: 0 0 1.5rem 0;
+  font-family: "Inter", sans-serif;
+  font-size: 1.75rem;
+  font-weight: 600;
+  color: #f1f5f9;
+  background: linear-gradient(135deg, #3b82f6, #8b5cf6);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+#tab-content p {
+  color: #94a3b8;
+  font-size: 1.1rem;
+  line-height: 1.7;
+  margin-bottom: 2rem;
+}
+
+#tab-content pre {
+  background: #0f172a;
+  border: 1px solid rgba(59, 130, 246, 0.2);
+  border-radius: 12px;
+  padding: 1.5rem;
+  overflow-x: auto;
+  position: relative;
+  box-shadow: inset 0 2px 8px rgba(0, 0, 0, 0.3);
+}
+
+#tab-content pre::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 2px;
+  background: linear-gradient(90deg, #3b82f6, #8b5cf6, #06b6d4);
+  border-radius: 12px 12px 0 0;
+}
+
+#tab-content code {
+  font-family: "JetBrains Mono", monospace;
+  font-size: 0.95rem;
+  font-weight: 400;
+  color: #e2e8f0;
+  line-height: 1.6;
+  white-space: pre;
+  display: block;
+}
+
+/* Syntax highlighting for better code readability */
+#tab-content code .keyword {
+  color: #c792ea;
+}
+
+#tab-content code .string {
+  color: #a5d6ff;
+}
+
+#tab-content code .comment {
+  color: #676e95;
+  font-style: italic;
+}
+
+#tab-content code .function {
+  color: #82aaff;
+}
+
+#tab-content code .number {
+  color: #f78c6c;
+}

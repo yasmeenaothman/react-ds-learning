@@ -1,0 +1,38 @@
+<svg width="300" height="150" viewBox="0 0 300 150" fill="none" xmlns="http://www.w3.org/2000/svg">
+<rect width="300" height="150" fill="#3b82f6" fill-opacity="0.1" rx="15"/>
+<!-- Array -->
+<rect x="20" y="10" width="40" height="30" fill="#3b82f6" stroke="#666666" stroke-width="2" rx="3"/>
+<rect x="65" y="10" width="40" height="30" fill="#8b5cf6" stroke="#666666" stroke-width="2" rx="3"/>
+<rect x="110" y="10" width="40" height="30" fill="#06b6d4" stroke="#666666" stroke-width="2" rx="3"/>
+<text x="40" y="30" fill="#ffffff" font-family="Arial" font-size="10" font-weight="bold" text-anchor="middle">[0]</text>
+<text x="85" y="30" fill="#ffffff" font-family="Arial" font-size="10" font-weight="bold" text-anchor="middle">[1]</text>
+<text x="130" y="30" fill="#ffffff" font-family="Arial" font-size="10" font-weight="bold" text-anchor="middle">[2]</text>
+<!-- Linked List -->
+<circle cx="40" cy="80" r="15" fill="#3b82f6" stroke="#666666" stroke-width="2"/>
+<circle cx="80" cy="80" r="15" fill="#8b5cf6" stroke="#666666" stroke-width="2"/>
+<circle cx="120" cy="80" r="15" fill="#06b6d4" stroke="#666666" stroke-width="2"/>
+<line x1="55" y1="80" x2="65" y2="80" stroke="#ffffff" stroke-width="2" stroke-linecap="round"/>
+<polygon points="60,70 70,80 60,90" fill="#ffffff"/>
+<line x1="95" y1="80" x2="105" y2="80" stroke="#ffffff" stroke-width="2" stroke-linecap="round"/>
+<polygon points="100,70 110,80 100,90" fill="#ffffff"/>
+<!-- Stack -->
+<rect x="180" y="60" width="30" height="10" fill="#3b82f6" stroke="#666666" stroke-width="2" rx="2"/>
+<rect x="180" y="50" width="30" height="10" fill="#8b5cf6" stroke="#666666" stroke-width="2" rx="2"/>
+<rect x="180" y="40" width="30" height="10" fill="#06b6d4" stroke="#666666" stroke-width="2" rx="2"/>
+<rect x="180" y="30" width="30" height="10" fill="#10b981" stroke="#666666" stroke-width="2" rx="2"/>
+<!-- Queue -->
+<rect x="230" y="60" width="10" height="30" fill="#3b82f6" stroke="#666666" stroke-width="2" rx="2"/>
+<rect x="245" y="60" width="10" height="30" fill="#8b5cf6" stroke="#666666" stroke-width="2" rx="2"/>
+<rect x="260" y="60" width="10" height="30" fill="#06b6d4" stroke="#666666" stroke-width="2" rx="2"/>
+<rect x="275" y="60" width="10" height="30" fill="#10b981" stroke="#666666" stroke-width="2" rx="2"/>
+<line x1="220" y1="75" x2="230" y2="75" stroke="#ffffff" stroke-width="2" stroke-linecap="round"/>
+<polygon points="225,70 235,75 225,80" fill="#ffffff"/>
+<line x1="285" y1="75" x2="295" y2="75" stroke="#ffffff" stroke-width="2" stroke-linecap="round"/>
+<polygon points="290,70 300,75 290,80" fill="#ffffff"/>
+<!-- Labels -->
+<text x="50" y="55" fill="#94a3b8" font-family="Arial" font-size="14" font-weight="bold" text-anchor="middle">Array</text>
+<text x="80" y="105" fill="#94a3b8" font-family="Arial" font-size="14" font-weight="bold" text-anchor="middle">Linked List</text>
+<text x="195" y="55" fill="#94a3b8" font-family="Arial" font-size="14" font-weight="bold" text-anchor="middle">Stack</text>
+<text x="255" y="105" fill="#94a3b8" font-family="Arial" font-size="14" font-weight="bold" text-anchor="middle">Queue</text>
+<text x="150" y="130" fill="#94a3b8" font-family="Arial" font-size="16" font-weight="bold" text-anchor="middle">Data Structures</text>
+</svg>
